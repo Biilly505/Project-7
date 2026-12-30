@@ -1,14 +1,17 @@
 ﻿//Arash Imani
 //Season detector
-using System.Security.Cryptography.X509Certificates;
-
 Console.Clear();
 Console.Write("How many hours have u worked?: ");
 var hour = Convert.ToInt32(Console.ReadLine());
-var salary = hour * 17;
+var salary = hour * 15;
 switch (salary)
 {
-    case x < 100:
-
-
+    case <= 100:
+        Console.WriteLine("You r not required to pay tax");
+        break;
+}
+switch (hour)
+{
+    
+    default:
 }
